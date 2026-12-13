@@ -165,7 +165,7 @@ djangorestframework-yaml==2.0.0
     # via -r requirements.in
 enum-compat==0.0.3
     # via asn1
-filelock==4.2.5
+filelock==4.3.3
     # via -r requirements.in
 frozenlist==1.8.0
     # via

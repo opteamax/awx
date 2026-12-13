@@ -26,7 +26,7 @@ django-solo
 django-split-settings==1.0.0    # We hit a strange issue where the release process errored when upgrading past 1.0.0 see UPGRADE BLOCKERS
 djangorestframework>=3.18.3  # CVE-2024-21520, CVE-2026-73228, CVE-2026-73229, CVE-2026-114136..114138; see UPGRADE BLOCKERs
 djangorestframework-yaml
-filelock>=4.2.5  # CVE-2025-68146, CVE-2026-22701, CVE-2026-112907..112940
+filelock>=4.3.3  # CVE-2025-68146, CVE-2026-22701, CVE-2026-112907..112940, CVE-2026-144333..144405
 GitPython>=3.2.1  # CVE-2023-41040; 2026 CVEs fixed up to 3.2.1 (CVE-2026-114145 and six GHSAs)
 grpcio
 irc
