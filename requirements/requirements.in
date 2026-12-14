@@ -12,7 +12,7 @@ cryptography>=48.0.1  # CVE-2023-49083, CVE-2023-50782, CVE-2024-0727, CVE-2024-
 Cython
 daphne>=4.0  # required by channels 4
 distro
-django>=5.2.17,<5.3  # Django 5.2 LTS (opteamax fork), allow patch updates
+django>=5.2.20,<5.3  # Django 5.2 LTS (opteamax fork), allow patch updates; CVE-2026-132092, CVE-2026-124827
 django-auth-ldap
 django-cors-headers
 django-crum
